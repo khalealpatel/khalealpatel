@@ -1,6 +1,6 @@
 # Khaleal Patel
 
-Texas A&M '28 · Ag. Systems Management · Supply chain + AI agents
+Texas A&M '28 · Systems Management · Supply chain + AI agents
 
 I build AI agents and supply-chain tools, and I teach other students to build with them.
 
@@ -18,3 +18,4 @@ I build AI agents and supply-chain tools, and I teach other students to build wi
 ## Elsewhere
 - Website: https://khalealpatel.com
 - LinkedIn: https://www.linkedin.com/in/khalealpatel
+- Suzy AI: https://www.suzyai.net
